@@ -1,0 +1,1 @@
+Build a fresh entry for the free make.fun bounty "Good Girl, Inspired: A Kitchen Perfumery Recipe": a program that writes one recipe of at most 1000 characters using only almond, coffee, tuberose, jasmine sambac, tonka bean, cacao and vanilla, with grams for each ingredient, beginner mixing and maceration steps, a stated curing time, and patch-test safety.
